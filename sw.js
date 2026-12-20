@@ -1,5 +1,5 @@
 // เปลี่ยนเลขเวอร์ชันทุกครั้งที่แก้ index.html เพื่อให้เครื่องผู้ใช้โหลดไฟล์ใหม่
-const CACHE = 'iph-v14';
+const CACHE = 'iph-v19';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './SFT.ttf'];
 
 self.addEventListener('install', e => {
